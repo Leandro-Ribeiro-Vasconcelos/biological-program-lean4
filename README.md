@@ -1,5 +1,8 @@
 # The Mathematics of the Biological Program — a Lean 4 formalization
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984390.svg)](https://doi.org/10.5281/zenodo.24984390)
+[![Lean Action CI](https://github.com/Leandro-Ribeiro-Vasconcelos/biological-program-lean4/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Leandro-Ribeiro-Vasconcelos/biological-program-lean4/actions/workflows/lean_action_ci.yml)
+
 Formal, machine-checked verification in **Lean 4** (with **Mathlib**) of Appendix A,
 *The Mathematics of the Biological Program*, of **_The Rise of Neophilosophy, Book III_**
 by **Leandro Ribeiro Vasconcelos**. Appendix A synthesizes the essay
@@ -75,12 +78,26 @@ repository page).
 
 ## How to cite
 
-Please cite the archived version on Zenodo (DOI to be added after the first release) and
-the book:
+Please cite the archived version on Zenodo:
 
-> Vasconcelos, L. R. *The Mathematics of the Biological Program: a Lean 4 formalization
-> of Appendix A of The Rise of Neophilosophy, Book III* (software). Zenodo.
+> Vasconcelos, L. R. (2026). *The Mathematics of the Biological Program: a Lean 4
+> formalization of Appendix A of The Rise of Neophilosophy, Book III* (software).
+> Zenodo. https://doi.org/10.5281/zenodo.24984390
 
+```bibtex
+@software{vasconcelos_biological_program_lean4,
+  author    = {Vasconcelos, Leandro Ribeiro},
+  title     = {The Mathematics of the Biological Program: a Lean 4 formalization
+               of Appendix A of The Rise of Neophilosophy, Book III},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24984390},
+  url       = {https://doi.org/10.5281/zenodo.24984390}
+}
+```
+
+The DOI above always resolves to the latest version; each release also has its own DOI
+(v1.0.0: [10.5281/zenodo.24984391](https://doi.org/10.5281/zenodo.24984391)).
 GitHub's **"Cite this repository"** button (from [`CITATION.cff`](CITATION.cff)) gives
 the citation in APA and BibTeX.
 

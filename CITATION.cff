@@ -12,6 +12,17 @@ authors:
   - family-names: "Vasconcelos"
     given-names: "Leandro Ribeiro"
 version: "1.0.0"
+date-released: "2026-12-08"
+doi: "10.5281/zenodo.24984390"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24984390"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24984391"
+    description: "Version v1.0.0"
+repository-code: "https://github.com/Leandro-Ribeiro-Vasconcelos/biological-program-lean4"
+url: "https://doi.org/10.5281/zenodo.24984390"
 license: Apache-2.0
 keywords:
   - Lean 4
