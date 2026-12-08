@@ -1,0 +1,21 @@
+{
+  "title": "The Mathematics of the Biological Program: a Lean 4 formalization of Appendix A of The Rise of Neophilosophy, Book III",
+  "upload_type": "software",
+  "description": "<p>Formal, machine-checked verification in Lean 4 (with Mathlib) of Appendix A, <em>The Mathematics of the Biological Program</em>, of <em>The Rise of Neophilosophy, Book III</em> by Leandro Ribeiro Vasconcelos, which synthesizes the essay <em>The Mathematics of Life: The Biological Program and the Calculus of Goods and Bads</em>.</p><p>The formalization proves that an altruistic society is better for every individual (Pareto superiority) and stable against free riding. It derives the Genetic Perpetuation Factor &Phi; = 1/(1 &minus; q) as the sum over all future generations, proves its monotonicity and convexity, and checks the numerical tables of the Appendix. Mathematical results are proved unconditionally; empirical premises are stated as explicit hypotheses and then checked on the calibrated data. All 106 theorems are proved without <code>sorry</code>.</p>",
+  "creators": [
+    {
+      "name": "Vasconcelos, Leandro Ribeiro"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "Biological Program",
+    "Neophilosophy",
+    "evolutionary ethics",
+    "altruism",
+    "game theory"
+  ]
+}

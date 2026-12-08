@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+type: software
+title: "The Mathematics of the Biological Program: a Lean 4 formalization of Appendix A of The Rise of Neophilosophy, Book III"
+abstract: >-
+  Formal, machine-checked verification in Lean 4 (with Mathlib) of Appendix A of
+  The Rise of Neophilosophy, Book III, which synthesizes the essay The Mathematics of
+  Life: The Biological Program and the Calculus of Goods and Bads. It proves that an
+  altruistic society is better for every individual (Pareto superiority) and stable
+  against free riding, separating mathematical results from empirical premises.
+authors:
+  - family-names: "Vasconcelos"
+    given-names: "Leandro Ribeiro"
+version: "1.0.0"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - Biological Program
+  - Neophilosophy
+  - evolutionary ethics
+  - altruism
+  - game theory
+references:
+  - type: book
+    title: "The Rise of Neophilosophy, Book III"
+    authors:
+      - family-names: "Vasconcelos"
+        given-names: "Leandro Ribeiro"
+  - type: generic
+    title: "The Mathematics of Life: The Biological Program and the Calculus of Goods and Bads"
+    authors:
+      - family-names: "Vasconcelos"
+        given-names: "Leandro Ribeiro"

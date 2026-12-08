@@ -1,0 +1,7 @@
+The Mathematics of the Biological Program — a Lean 4 formalization
+Copyright 2026 Leandro Ribeiro Vasconcelos
+
+This product formalizes Appendix A of "The Rise of Neophilosophy, Book III" and the
+essay "The Mathematics of Life: The Biological Program and the Calculus of Goods and
+Bads", both by Leandro Ribeiro Vasconcelos. The book and the essay are not covered by
+the Apache License 2.0.
